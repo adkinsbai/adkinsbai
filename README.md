@@ -2,7 +2,7 @@
 
 # Adkins Bai
 
-### AI Product Founder | Full-Stack Builder | Voice, RAG, Agentic Workflows
+### AI Product Founder | Full-Stack Builder | Voice AI, RAG Systems, Agentic Workflows
 
 I build practical AI-native products: desktop agents, voice interfaces, enterprise knowledge systems, and full-stack agent applications.
 
