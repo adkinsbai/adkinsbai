@@ -1,67 +1,108 @@
-# Hi, I'm Adkins Bai
+<div align="center">
 
-I build AI-native products that turn models into usable workflows.
+# Adkins Bai
 
-My focus is not only prompting or demos. I work across product definition, full-stack engineering, local desktop agents, RAG systems, and deployment so an idea can become something people can actually use.
+### AI Product Founder | Full-Stack Builder | Voice, RAG, Agentic Workflows
 
-## What I'm Building
+I build practical AI-native products: desktop agents, voice interfaces, enterprise knowledge systems, and full-stack agent applications.
 
-| Product | What it does | Stack / focus |
+[![GitHub](https://img.shields.io/badge/GitHub-adkinsbai-181717?style=for-the-badge&logo=github)](https://github.com/adkinsbai)
+[![AI Products](https://img.shields.io/badge/Focus-AI%20Products-0B6E69?style=for-the-badge)](#what-i-build)
+[![Founder Mode](https://img.shields.io/badge/Mode-Founder%20%2B%20Builder-7A3E9D?style=for-the-badge)](#founder-profile)
+
+</div>
+
+---
+
+## What I Build
+
+I work at the layer where AI becomes product:
+
+- voice-to-action tools that fit into real desktop workflows
+- RAG and enterprise knowledge systems for teams
+- agent-powered applications with identity, matching, chat, and user models
+- rapid MVPs that can become release-ready software
+
+My standard is simple: a product should feel useful in the first session, not only impressive in a demo.
+
+## Product Portfolio
+
+| Product | Role | What it proves |
 | --- | --- | --- |
-| [TypeUp](https://github.com/adkinsbai/typeup) | Windows desktop voice transcription and AI editing client. Local app, bundled Python engine, push-to-talk workflow, release-ready installer. | Electron, React, Node, Python, STT, local automation |
-| [Enterprise KB](https://github.com/adkinsbai/enterprise-kb) | Enterprise knowledge base shell around RAGFlow with users, permissions, document management, streaming AI chat, training modules, and admin workflows. | Next.js 14, TypeScript, Tailwind, RAGFlow API, SSE |
-| [Second-Me Skills / Qiubi](https://github.com/adkinsbai/Second-Me-Skills) | AI social / agent application work on top of SecondMe, including full-stack Next.js product flows and reusable agent-building skills. | Next.js, TypeScript, SecondMe API, OAuth, agent workflows |
-| [VoxType](https://github.com/adkinsbai/voxtype) | Voice input and productivity experiments around practical AI-assisted typing. | Web UI, voice interaction, product prototyping |
+| [TypeUp](https://github.com/adkinsbai/typeup) | Founder / builder | Windows desktop AI voice transcription and editing client with local engine orchestration, Electron UI, Python agent, and release packaging. |
+| [Enterprise KB](https://github.com/adkinsbai/enterprise-kb) | Full-stack AI product builder | Enterprise RAG shell around RAGFlow: users, permissions, document workflows, streaming AI chat, training modules, and admin operations. |
+| [Second-Me Skills / Qiubi](https://github.com/adkinsbai/Second-Me-Skills) | Agent app builder | Full-stack SecondMe / agent application work, including social product flows, OAuth, daily matching, chat, community, and reusable build skills. |
+| [VoxType](https://github.com/adkinsbai/voxtype) | AI interaction prototyper | Voice-input and AI typing experiments for practical productivity workflows. |
 
 ## Founder Profile
 
-I care about the product layer of AI:
+I am building in the AI product space with a bias toward shipping.
 
-- turning rough AI capabilities into repeatable user workflows
-- building end-to-end products instead of isolated model demos
-- designing local-first and privacy-aware AI tools
-- connecting RAG, agents, voice, and desktop automation into real business use cases
-- shipping prototypes quickly, then hardening them into usable software
+**Product judgment**
 
-## Technical Range
+I care about real user workflows, not model novelty alone. I think through the full loop: problem, interface, data, model behavior, feedback, packaging, and iteration.
 
-**AI product systems**
+**Engineering depth**
 
-RAG applications, streaming chat, knowledge-base workflows, agent toolchains, prompt-to-product automation, speech-to-text products, AI writing and editing flows.
+I can move from frontend to backend to desktop runtime. I am comfortable building the product surface, integrating APIs, managing local engines, and preparing releases.
 
-**Engineering**
+**AI systems focus**
 
-TypeScript, Next.js, React, Tailwind CSS, Python, Electron, Node.js, local backend services, GitHub Releases, Windows desktop packaging, API integration.
+My work spans RAG, voice, agents, desktop automation, streaming chat, OAuth, local-first tools, and knowledge workflows.
 
-**Product execution**
+## Technical Stack
 
-PRD thinking, rapid MVP building, user workflow design, release packaging, deployment, and iteration from real product feedback.
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/RAGFlow-111827?style=flat-square" alt="RAGFlow" />
+  <img src="https://img.shields.io/badge/STT-Voice%20AI-5B21B6?style=flat-square" alt="Speech to text" />
+  <img src="https://img.shields.io/badge/Agents-Workflow%20AI-B45309?style=flat-square" alt="Agents" />
+</p>
 
 ## Current Direction
 
-I'm building toward practical AI tools for:
+I am especially interested in:
 
-- personal productivity through voice and AI editing
-- enterprise knowledge management and RAG operations
-- agent-powered apps that help people discover, communicate, and make decisions
+- AI productivity tools that reduce friction in everyday work
+- local desktop agents that make model output immediately actionable
+- enterprise RAG systems with real permissions, operations, and workflow design
+- agent-native applications that combine identity, context, chat, and decision support
 
-My bias is simple: AI products should feel useful in the first session, not just impressive in a demo.
+## Featured Repositories
 
-## Selected Repositories
+<a href="https://github.com/adkinsbai/typeup">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=typeup&hide_border=true" alt="TypeUp repository card" />
+</a>
+<a href="https://github.com/adkinsbai/enterprise-kb">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=enterprise-kb&hide_border=true" alt="Enterprise KB repository card" />
+</a>
 
-[![TypeUp](https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=typeup&theme=default)](https://github.com/adkinsbai/typeup)
-[![Enterprise KB](https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=enterprise-kb&theme=default)](https://github.com/adkinsbai/enterprise-kb)
+<br /><br />
 
-[![Second-Me-Skills](https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=Second-Me-Skills&theme=default)](https://github.com/adkinsbai/Second-Me-Skills)
-[![VoxType](https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=voxtype&theme=default)](https://github.com/adkinsbai/voxtype)
+<a href="https://github.com/adkinsbai/Second-Me-Skills">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=Second-Me-Skills&hide_border=true" alt="Second-Me-Skills repository card" />
+</a>
+<a href="https://github.com/adkinsbai/voxtype">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=adkinsbai&repo=voxtype&hide_border=true" alt="VoxType repository card" />
+</a>
 
 ## GitHub Signal
 
-![Adkins' GitHub stats](https://github-readme-stats.vercel.app/api?username=adkinsbai&show_icons=true&hide_title=true&hide_border=true)
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adkinsbai&show_icons=true&hide_title=true&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adkinsbai&layout=compact&hide_border=true" alt="Top languages" />
+</p>
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adkinsbai&layout=compact&hide_border=true)
+---
 
-## Connect
+<div align="center">
 
-- GitHub: [@adkinsbai](https://github.com/adkinsbai)
-- Building in public around AI products, voice interfaces, RAG systems, and agent applications.
+### Building AI products from prototype to shipped software.
+
+</div>
